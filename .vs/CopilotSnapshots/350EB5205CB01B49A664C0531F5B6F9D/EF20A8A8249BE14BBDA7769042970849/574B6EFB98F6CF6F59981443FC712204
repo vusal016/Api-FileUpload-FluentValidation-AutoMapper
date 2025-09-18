@@ -1,0 +1,11 @@
+﻿using FirstAPI.Models;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata;
+
+namespace FirstAPI.Configuration
+{
+    public class ControlProductControllerler: IEntityTypeconfiguration<Product>
+    {
+            
+    }
+}
