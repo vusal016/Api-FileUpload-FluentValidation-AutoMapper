@@ -1,6 +1,9 @@
 ﻿using FirstAPI.Data;
+using FirstAPI.Dtos.ProductDtos;
+using FirstAPI.Models;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace FirstAPI.Controllers
 {
@@ -11,15 +14,42 @@ namespace FirstAPI.Controllers
         [HttpGet]
         public IActionResult GetProducts()
         {
-            var products = appDb.Products.ToList();
-            return Ok(products);
+            var products = appDb.Products
+                .Include(p => p.Category)
+                .ToList();
+            var produductsReturnDto = products.Select(product => new ProductReturnDto
+            {
+                Name = product.Name,
+                Description = product.Description,
+                Price = product.Price,
+                CreatedAt = product.CreatedAt,
+                UpdateAt = product.UpdatedAt,
+                Category = new CategoryInProductReturnDto
+                {
+                    Id = product.Category.Id,
+                    Name = product.Category.Name,
+                    Description = product.Category.Description
+                }
+            }).ToList();
+            return Ok(produductsReturnDto);
         }
         [HttpPost]
-        public IActionResult Product(Models.Product product)
+        public IActionResult CreateProduct(ProductCreateDto productCreateDto)
         {
+            var category = appDb.Categories.Find(productCreateDto.CategoryId);
+            if (category == null) return BadRequest("Invalid CategoryId");
+            var product = new Product
+            {
+                Name = productCreateDto.Name,
+                Price = productCreateDto.Price,
+                CategoryId = productCreateDto.CategoryId,
+                CreatedAt = DateTime.UtcNow
+
+            };
             appDb.Products.Add(product);
             appDb.SaveChanges();
-            return CreatedAtAction(nameof(GetProducts), new { id = product.Id }, product);
+            return Ok(product);
+
         }
         [HttpPost]
         [Route("bulk")]
@@ -32,12 +62,31 @@ namespace FirstAPI.Controllers
         [HttpGet("{id}")]
         public IActionResult GetbyId(int id)
         {
-            var product = appDb.Products.Find(id);
+            var product = appDb.Products
+                .Include(p => p.Category)
+                .FirstOrDefault(p => p.Id == id);
             if (product == null)
             {
                 return NotFound();
             }
-            return Ok(product);
+            var productReturnDto = new ProductReturnDto
+            {
+                Name = product.Name,
+                Description = product.Description,
+                Price = product.Price,
+                CreatedAt = product.CreatedAt,
+                UpdateAt = product.UpdatedAt,
+                Category = new CategoryInProductReturnDto
+                {
+                    Id = product.Category.Id,
+                    Name = product.Category.Name,
+                    Description = product.Category.Description
+
+                }
+
+            };
+
+            return Ok(productReturnDto);
         }
         [HttpPut("{id}")]
         public IActionResult UpdateProduct(int id, Models.Product updatedProduct)
@@ -53,7 +102,7 @@ namespace FirstAPI.Controllers
             product.UpdatedAt = DateTime.UtcNow;
             appDb.SaveChanges();
             return NoContent();
-         
+
         }
         [HttpDelete("{id}")]
         public IActionResult DeleteProduct(int id)
@@ -66,9 +115,9 @@ namespace FirstAPI.Controllers
             appDb.Products.Remove(product);
             appDb.SaveChanges();
             return NoContent();
-        }   
+        }
 
     }
 }
-          
+
 

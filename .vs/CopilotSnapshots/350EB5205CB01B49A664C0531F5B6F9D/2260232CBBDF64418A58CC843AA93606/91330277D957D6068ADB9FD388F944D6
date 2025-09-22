@@ -1,0 +1,29 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace FirstAPI.Atributes
+{
+    public class FileTypeAttribute: ValidationAttribute
+    {   
+        private readonly string[] _allowedFileTypes;
+        public FileTypeAttribute(string[] allowedFileTypes)
+        {
+            _allowedFileTypes = allowedFileTypes;
+        }
+        protected override ValidationResult? IsValid(object? value, ValidationContext validationContext)
+        {
+            var file = value as IFormFile;
+            if (file != null)
+            {
+                var fileExtension = Path.GetExtension(file.FileName).ToLower();
+                if (!_allowedFileTypes.Contains(fileExtension))
+                {
+                    return new ValidationResult($"Invalid file type. Allowed types are: {string.Join(", ", _allowedFileTypes)}");
+                }
+            }
+            return ValidationResult.Success;
+        }
+
+
+
+    }
+}

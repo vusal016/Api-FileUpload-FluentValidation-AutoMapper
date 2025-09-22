@@ -1,7 +1,9 @@
 ﻿using FirstAPI.Data;
+using FirstAPI.Dtos.CategoryDtos;
 using FirstAPI.Models;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace FirstAPI.Controllers
 {
@@ -12,12 +14,35 @@ namespace FirstAPI.Controllers
         [HttpGet]
         public IActionResult GetCategories()
         {
-            var categories = appDb.Categories.ToList();
-            return Ok(categories);
+            var categoryReturnDtos = appDb.Categories
+                .Include(c => c.Products)
+                .Select(category => new CategoryReturnDto
+                {
+                    Name = category.Name,
+                    Description = category.Description,
+                    CreatedAt = category.CreatedAt,
+                    UpdatedAt = category.UpdatedAt,
+                    Products = category.Products.Select(product => new ProductInCategoryReturnDto
+                    {
+                        Id = product.Id,
+                        Name = product.Name,
+                        Description = product.Description,
+                        Price = product.Price,
+                        CreatedAt = product.CreatedAt,
+                        UpdatedAt = product.UpdatedAt
+                    }).ToList()
+                }).ToList();
+            return Ok(categoryReturnDtos);
         }
         [HttpPost]
-        public IActionResult Category(Category category)
+        public IActionResult Category(CategoryCreateDto categoryCreateDto)
         {
+            var category = new Category
+            {
+                Name = categoryCreateDto.Name,
+                Description = categoryCreateDto.Description,
+                CreatedAt = DateTime.UtcNow
+            };
             appDb.Categories.Add(category);
             appDb.SaveChanges();
             return CreatedAtAction(nameof(GetCategories), new { id = category.Id }, category);
@@ -33,12 +58,31 @@ namespace FirstAPI.Controllers
         [HttpGet("{id}")]
         public IActionResult GetbyId(int id)
         {
-            var category = appDb.Categories.Find(id);
+            var category = appDb.Categories
+                .Include(c => c.Products)
+                .FirstOrDefault(c => c.Id == id);
             if (category == null)
             {
                 return NotFound();
             }
-            return Ok(category);
+            var categoryReturnDto = new CategoryReturnDto
+            {
+                Name = category.Name,
+                Description = category.Description,
+                CreatedAt = category.CreatedAt,
+                UpdatedAt = category.UpdatedAt,
+                Products = category.Products.Select(product => new ProductInCategoryReturnDto
+                {
+                    Id = product.Id,
+                    Name = product.Name,
+                    Description = product.Description,
+                    Price = product.Price,
+                    CreatedAt = product.CreatedAt,
+                    UpdatedAt = product.UpdatedAt
+                }).ToList()
+            };
+
+            return Ok(categoryReturnDto);
         }
         [HttpPut("{id}")]   
         public IActionResult UpdateCategory(int id, Category updatedCategory)

@@ -13,7 +13,8 @@ namespace FirstAPI.Configuration
             builder.Property(c => c.Description).HasMaxLength(500);
             builder.Property(c => c.CreatedAt).IsRequired().HasDefaultValueSql("GETDATE()");
             builder.Property(c => c.UpdatedAt).IsRequired(false);
-         
+            builder.Property(c => c.ImageUrl).HasMaxLength(255);
+
         }
     }
 }
