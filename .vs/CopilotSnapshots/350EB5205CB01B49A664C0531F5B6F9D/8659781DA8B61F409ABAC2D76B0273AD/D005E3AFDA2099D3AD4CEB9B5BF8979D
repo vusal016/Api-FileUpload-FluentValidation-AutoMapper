@@ -1,0 +1,49 @@
+﻿using FirstAPI.Data;
+using FirstAPI.Dtos.CategoryDtos;
+using FluentValidation;
+using FluentValidation.AspNetCore;
+using Microsoft.EntityFrameworkCore;
+
+namespace FirstAPI
+{
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            var builder = WebApplication.CreateBuilder(args);
+
+            // Add services to the container.
+            builder.Services.AddControllers();
+            
+            // Add FluentValidation
+            builder.Services.AddFluentValidationAutoValidation()
+                           .AddFluentValidationClientsideAdapters();
+            
+            // Register validators
+            builder.Services.AddScoped<IValidator<CategoryCreateDto>, CategoryCreateDtoValidator>();
+
+            // Add Entity Framework DbContext
+            builder.Services.AddDbContext<AppDbContext>(options =>
+                options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+            
+            // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+            builder.Services.AddEndpointsApiExplorer();
+            builder.Services.AddSwaggerGen();
+
+            var app = builder.Build();
+
+            // Configure the HTTP request pipeline.
+            if (app.Environment.IsDevelopment())
+            {
+                app.UseSwagger();
+                app.UseSwaggerUI();
+            }
+
+            app.UseAuthorization();
+
+            app.MapControllers();
+
+            app.Run();
+        }
+    }
+}

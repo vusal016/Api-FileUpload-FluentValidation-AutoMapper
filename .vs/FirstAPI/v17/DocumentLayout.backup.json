@@ -3,8 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\dtos\\categorydtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:dtos\\categorydtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\mapper\\mapprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:mapper\\mapprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\dtos\\categorydtos\\categoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:dtos\\categorydtos\\categoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\dtos\\categorydtos\\categoryreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:dtos\\categorydtos\\categoryreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\helpers\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:helpers\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\atributes\\filetypeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -15,44 +35,40 @@
       "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:atributes\\filelengthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\configuration\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:configuration\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\dtos\\categorydtos\\categoryreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:dtos\\categorydtos\\categoryreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\dtos\\categorydtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:dtos\\categorydtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\dtos\\productdtos\\productreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:dtos\\productdtos\\productreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\configuration\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:configuration\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\dtos\\productdtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:dtos\\productdtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\configuration\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -61,10 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\firstapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{DC8C636C-1CF1-4B81-8BCC-76F63A253EFB}|FirstAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -74,7 +86,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -82,7 +94,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAA3wDwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T14:07:55.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "FileTypeAttribute.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Atributes\\FileTypeAttribute.cs",
               "RelativeDocumentMoniker": "Atributes\\FileTypeAttribute.cs",
@@ -90,51 +115,124 @@
               "RelativeToolTip": "Atributes\\FileTypeAttribute.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T09:59:42.925Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-22T09:59:42.925Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FileLengthAttribute.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Atributes\\FileLengthAttribute.cs",
-              "RelativeDocumentMoniker": "Atributes\\FileLengthAttribute.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Atributes\\FileLengthAttribute.cs",
-              "RelativeToolTip": "Atributes\\FileLengthAttribute.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBYAAAAsAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "FileManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Helpers\\FileManager.cs",
+              "RelativeDocumentMoniker": "Helpers\\FileManager.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Helpers\\FileManager.cs",
+              "RelativeToolTip": "Helpers\\FileManager.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwB8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T09:55:00.923Z",
+              "WhenOpened": "2025-09-24T21:28:18.939Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAAAFQAAAAnAAAAAAAAAA==",
+              "Title": "CategoryReturnDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CategoryDtos\\CategoryReturnDto.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
+              "RelativeToolTip": "Dtos\\CategoryDtos\\CategoryReturnDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T14:07:55.28Z",
+              "WhenOpened": "2025-09-22T09:28:34.7Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Models\\Category.cs",
-              "RelativeDocumentMoniker": "Models\\Category.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Models\\Category.cs",
-              "RelativeToolTip": "Models\\Category.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAzwA0AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "CategoryUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\CategoryDtos\\CategoryUpdateDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CategoryDtos\\CategoryUpdateDto.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\CategoryDtos\\CategoryUpdateDto.cs",
+              "RelativeToolTip": "Dtos\\CategoryDtos\\CategoryUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T13:49:38.3Z",
+              "WhenOpened": "2025-09-27T19:42:22.162Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
+              "Title": "MapProfile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Mapper\\MapProfile.cs",
+              "RelativeDocumentMoniker": "Mapper\\MapProfile.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Mapper\\MapProfile.cs*",
+              "RelativeToolTip": "Mapper\\MapProfile.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:08:07.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwBUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T12:56:11.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileLengthAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Atributes\\FileLengthAttribute.cs",
+              "RelativeDocumentMoniker": "Atributes\\FileLengthAttribute.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Atributes\\FileLengthAttribute.cs",
+              "RelativeToolTip": "Atributes\\FileLengthAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T09:55:00.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoryCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CategoryDtos\\CategoryCreateDto.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
+              "RelativeToolTip": "Dtos\\CategoryDtos\\CategoryCreateDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:54:01.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductReturnDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\ProductDtos\\ProductReturnDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ProductDtos\\ProductReturnDto.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\ProductDtos\\ProductReturnDto.cs",
+              "RelativeToolTip": "Dtos\\ProductDtos\\ProductReturnDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowBEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:59:58.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T13:34:44.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "CategoryConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Configuration\\CategoryConfiguration.cs",
               "RelativeDocumentMoniker": "Configuration\\CategoryConfiguration.cs",
@@ -142,12 +240,11 @@
               "RelativeToolTip": "Configuration\\CategoryConfiguration.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T13:56:57.398Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T13:56:57.398Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 13,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Models\\Product.cs",
               "RelativeDocumentMoniker": "Models\\Product.cs",
@@ -155,77 +252,23 @@
               "RelativeToolTip": "Models\\Product.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T13:18:26.726Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T13:18:26.726Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CategoryCreateDto.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
-              "RelativeDocumentMoniker": "Dtos\\CategoryDtos\\CategoryCreateDto.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\CategoryDtos\\CategoryCreateDto.cs*",
-              "RelativeToolTip": "Dtos\\CategoryDtos\\CategoryCreateDto.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T08:54:01.795Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T13:49:38.3Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T13:31:43.44Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CategoryReturnDto.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
-              "RelativeDocumentMoniker": "Dtos\\CategoryDtos\\CategoryReturnDto.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
-              "RelativeToolTip": "Dtos\\CategoryDtos\\CategoryReturnDto.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAD4vwkAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T09:28:34.7Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "Controllers\\ProductController.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAwwCEAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T13:20:10.719Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ProductReturnDto.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\ProductDtos\\ProductReturnDto.cs",
-              "RelativeDocumentMoniker": "Dtos\\ProductDtos\\ProductReturnDto.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\ProductDtos\\ProductReturnDto.cs",
-              "RelativeToolTip": "Dtos\\ProductDtos\\ProductReturnDto.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAA4wBEAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T08:59:58.547Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "ProductCreateDto.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Dtos\\ProductDtos\\ProductCreateDto.cs",
               "RelativeDocumentMoniker": "Dtos\\ProductDtos\\ProductCreateDto.cs",
@@ -233,12 +276,35 @@
               "RelativeToolTip": "Dtos\\ProductDtos\\ProductCreateDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-20T22:24:43.398Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-20T22:24:43.398Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIBJwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T13:31:43.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T13:20:10.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Properties\\launchSettings.json",
@@ -250,7 +316,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 17,
               "Title": "ProductController.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Configuration\\ProductController.cs",
               "RelativeDocumentMoniker": "Configuration\\ProductController.cs",
@@ -259,30 +325,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-18T13:41:51.922Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T12:56:11.938Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\FirstAPI\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-18T13:34:44.31Z"
             }
           ]
         }

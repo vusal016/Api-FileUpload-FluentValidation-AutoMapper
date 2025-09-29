@@ -1,52 +1,51 @@
 ﻿using FirstAPI.Data;
 using FirstAPI.Dtos.CategoryDtos;
 using FirstAPI.Models;
-using Microsoft.AspNetCore.Http;
+using FirstAPI.Helpers;
+using FluentValidation;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using AutoMapper;
+using FirstAPI.Mapper;
 
 namespace FirstAPI.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class CategoryController(AppDbContext appDb) : ControllerBase
+    public class CategoryController(AppDbContext appDb, IValidator<CategoryCreateDto> validator, IMapper mapper) : ControllerBase
     {
         [HttpGet]
         public IActionResult GetCategories()
         {
-            var categoryReturnDtos = appDb.Categories
+            var categories = appDb.Categories
                 .Include(c => c.Products)
-                .Select(category => new CategoryReturnDto
-                {
-                    Name = category.Name,
-                    Description = category.Description,
-                    CreatedAt = category.CreatedAt,
-                    UpdatedAt = category.UpdatedAt,
-                    Products = category.Products.Select(product => new ProductInCategoryReturnDto
-                    {
-                        Id = product.Id,
-                        Name = product.Name,
-                        Description = product.Description,
-                        Price = product.Price,
-                        CreatedAt = product.CreatedAt,
-                        UpdatedAt = product.UpdatedAt
-                    }).ToList()
-                }).ToList();
+                .ToList();
+
+            var categoryReturnDtos = mapper.Map<List<CategoryReturnDto>>(categories);
+
             return Ok(categoryReturnDtos);
         }
+
         [HttpPost]
-        public IActionResult Category(CategoryCreateDto categoryCreateDto)
+        public async Task<IActionResult> Category([FromForm] CategoryCreateDto categoryCreateDto)
         {
-            var category = new Category
+            // Validate using FluentValidation
+            var validationResult = await validator.ValidateAsync(categoryCreateDto);
+            if (!validationResult.IsValid)
             {
-                Name = categoryCreateDto.Name,
-                Description = categoryCreateDto.Description,
-                CreatedAt = DateTime.UtcNow
-            };
+                foreach (var error in validationResult.Errors)
+                {
+                    ModelState.AddModelError(error.PropertyName, error.ErrorMessage);
+                }
+                return BadRequest(ModelState);
+            }
+            var category = mapper.Map<Category>(categoryCreateDto);
+
             appDb.Categories.Add(category);
             appDb.SaveChanges();
             return CreatedAtAction(nameof(GetCategories), new { id = category.Id }, category);
         }
+
         [HttpPost]
         [Route("bulk")]
         public IActionResult BulkInsertCategories(List<Category> categories)
@@ -55,49 +54,38 @@ namespace FirstAPI.Controllers
             appDb.SaveChanges();
             return Ok(new { Message = $"{categories.Count} categories inserted successfully." });
         }
+
         [HttpGet("{id}")]
         public IActionResult GetbyId(int id)
         {
+            var data = Request;
             var category = appDb.Categories
                 .Include(c => c.Products)
                 .FirstOrDefault(c => c.Id == id);
-            if (category == null)
-            {
-                return NotFound();
-            }
-            var categoryReturnDto = new CategoryReturnDto
-            {
-                Name = category.Name,
-                Description = category.Description,
-                CreatedAt = category.CreatedAt,
-                UpdatedAt = category.UpdatedAt,
-                Products = category.Products.Select(product => new ProductInCategoryReturnDto
-                {
-                    Id = product.Id,
-                    Name = product.Name,
-                    Description = product.Description,
-                    Price = product.Price,
-                    CreatedAt = product.CreatedAt,
-                    UpdatedAt = product.UpdatedAt
-                }).ToList()
-            };
-
+            if (category == null) return NotFound();
+            var categoryReturnDto = mapper.Map<CategoryReturnDto>(category);
             return Ok(categoryReturnDto);
         }
-        [HttpPut("{id}")]   
-        public IActionResult UpdateCategory(int id, Category updatedCategory)
+
+        [HttpPut("{id}")]
+        public IActionResult UpdateCategory([FromRoute] int id, [FromForm] CategoryUpdateDto categoryUpdateDto)
         {
             var category = appDb.Categories.Find(id);
-            if (category == null)
+            if (category == null) return NotFound();
+            string oldImageUrl = category.ImageUrl;
+            mapper.Map(categoryUpdateDto, category);
+            if (categoryUpdateDto.File != null)
             {
-                return NotFound();
+
+                FileManager.DeleteFile("images", oldImageUrl);
+
+
             }
-            category.Name = updatedCategory.Name;
-            category.Description = updatedCategory.Description;
-            category.UpdatedAt = DateTime.UtcNow;
+          
             appDb.SaveChanges();
             return NoContent();
         }
+
         [HttpDelete("{id}")]
         public IActionResult DeleteCategory(int id)
         {
@@ -110,6 +98,7 @@ namespace FirstAPI.Controllers
             appDb.SaveChanges();
             return NoContent();
         }
+
         [HttpPatch]
         [Route("{id}")]
         public IActionResult RenameCategory(int id, [FromBody] string newName)
@@ -124,7 +113,5 @@ namespace FirstAPI.Controllers
             appDb.SaveChanges();
             return NoContent();
         }
-
-
     }
 }

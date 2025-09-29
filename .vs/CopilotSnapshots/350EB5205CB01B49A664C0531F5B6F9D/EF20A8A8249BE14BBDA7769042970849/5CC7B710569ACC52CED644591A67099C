@@ -1,0 +1,16 @@
+﻿namespace FirstAPI.Helpers
+{
+    public static class FileManager
+    {
+        public static string SaveFile(IFormFile file, string folderName)
+        {
+            var fileName = Guid.NewGuid() + Path.GetExtension(file.FileName);
+            var savePath = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", folderName, fileName);
+            using (var stream = new FileStream(savePath, FileMode.Create))
+            {
+                file.CopyTo(stream);
+            }
+            return fileName;
+        }
+    }
+}

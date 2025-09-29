@@ -1,0 +1,20 @@
+﻿using AutoMapper;
+using FirstAPI.Dtos.CategoryDtos;
+using FirstAPI.Models;
+
+namespace FirstAPI.Mapper
+{
+    public class MapProfile:Profile
+    {
+        public MapProfile()
+        {
+            CreateMap<Product, ProductInCategoryReturnDto>();
+            CreateMap<Category, CategoryReturnDto>()
+            .ForMember(dest => dest.ImageUrl, opt => opt.MapFrom(src => "http//lochalhost.5293/images/" + src.ImageUrl))
+            .ForMember(dest => dest.Products, opt => opt.MapFrom(src => src.Products));
+            .CreateMap<CategoryCreateDto, Category>()
+            .ForMember(dest=>dest.ImageUrl,opt=>opt.MapFrom(src=>src.File.SaveFile("images")))
+        }
+    }
+}
+    

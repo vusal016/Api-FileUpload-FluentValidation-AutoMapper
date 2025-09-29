@@ -18,9 +18,19 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "category",
-        "Type": "FirstAPI.Models.Category",
-        "IsRequired": true
+        "Name": "Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Description",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "File",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []
@@ -127,15 +137,15 @@
   },
   {
     "ContainingType": "FirstAPI.Controllers.ProductController",
-    "Method": "Product",
+    "Method": "CreateProduct",
     "RelativePath": "api/Product",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "product",
-        "Type": "FirstAPI.Models.Product",
+        "Name": "productCreateDto",
+        "Type": "FirstAPI.Dtos.ProductDtos.ProductCreateDto",
         "IsRequired": true
       }
     ],

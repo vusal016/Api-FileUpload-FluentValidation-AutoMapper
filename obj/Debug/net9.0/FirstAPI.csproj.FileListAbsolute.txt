@@ -164,3 +164,6 @@ C:\Users\User\OneDrive\Desktop\Pb305\FirstAPI\bin\Debug\net9.0\runtimes\win\lib\
 C:\Users\User\OneDrive\Desktop\Pb305\FirstAPI\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
 C:\Users\User\OneDrive\Desktop\Pb305\FirstAPI\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 C:\Users\User\OneDrive\Desktop\Pb305\FirstAPI\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\OneDrive\Desktop\Pb305\FirstAPI\bin\Debug\net9.0\FluentValidation.dll
+C:\Users\User\OneDrive\Desktop\Pb305\FirstAPI\bin\Debug\net9.0\FirstAPI.staticwebassets.runtime.json
+C:\Users\User\OneDrive\Desktop\Pb305\FirstAPI\bin\Debug\net9.0\AutoMapper.dll
